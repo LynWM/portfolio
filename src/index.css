@@ -10,8 +10,8 @@
   --color-accent: #7c3aed;
   --color-pop: #e9a8ff;
 
-  --font-head: "Fraunces", Georgia, serif;
-  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-head: "Barlow", system-ui, sans-serif;
+  --font-body: "Barlow", system-ui, sans-serif;
 }
 
 @layer base {
