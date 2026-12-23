@@ -55,7 +55,7 @@
 
   .section { padding-block: 64px; }
   @media (min-width: 768px) {
-    .section { padding-block: 84px; }
+    .section { padding-block: 65px; }
   }
 
   .btn {
