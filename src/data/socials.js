@@ -1,8 +1,8 @@
 import { Mail } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "./BrandIcons";
+import { GithubIcon, LinkedinIcon } from "../components/BrandIcons";
 
-const socials = [
-  { label: "Email", href: "mailto:lynmurathimi@gmail.com", Icon: Mail },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/lynettemurathimi/", Icon: LinkedinIcon },
-  { label: "GitHub", href: "https://github.com/LynWM", Icon: GithubIcon },
+export const socials = [
+  { label: "Email", href: "mailto:lynmurathimi@gmail.com", Icon: Mail, external: false },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/lynettemurathimi/", Icon: LinkedinIcon, external: true},
+  { label: "GitHub", href: "https://github.com/LynWM", target:"_blank", Icon: GithubIcon, external: true },
 ];
