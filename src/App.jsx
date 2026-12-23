@@ -2,8 +2,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToHash from "./components/ScrollToHash";
+import Home from "./pages/Home";
 
-const Home = () => <div className="wrap section">Home page coming soon</div>;
+
 const CaseStudy = () => <div className="wrap section">Case study coming soon</div>;
 
 export default function App() {
