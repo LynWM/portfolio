@@ -10,7 +10,7 @@ export default function About() {
           <div className="max-w-[62ch] space-y-4">
             <p>
               I started in IT and moved into full-stack software development because I wanted to build
-              things people actually use, not just things that work.
+              things people actually use, that eases their day to day activities.
             </p>
             <p>
               The more I build, the more I notice that small decisions, like spacing, wording, or
@@ -19,7 +19,7 @@ export default function About() {
             </p>
             <p>
               I like taking an idea, figuring out how it should work, and turning it into
-              something real.
+              something efficient.
             </p>
           </div>
 
