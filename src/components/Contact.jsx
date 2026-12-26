@@ -53,7 +53,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section bg-surface">
       <div className="wrap">
-        <h2 className="mb-3 text-[clamp(30px,4vw,40px)] font-bold">Let's talk</h2>
+        <h2 className="mb-3 text-[clamp(30px,4vw,40px)] font-bold">Let's Connect</h2>
         <p className="mb-9 max-w-[60ch] text-muted">
           Have a role or a project in mind? Send me a message and I'll reply soon.
         </p>
@@ -79,7 +79,7 @@ export default function Contact() {
               tabIndex={-1}
               autoComplete="off"
               aria-hidden="true"
-              className="absolute left-[9999px]"
+              className="sr-only"
             />
 
             <button
@@ -141,7 +141,7 @@ export default function Contact() {
                 ))}
             </ul>
 
-            <a href="/Lynette_Murathimi.pdf" download className="btn btn-out">
+            <a href="/Lynette_Murathimi_CV.pdf" download className="btn btn-out">
               <Download size={16} aria-hidden="true" />
               Download CV
             </a>
