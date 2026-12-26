@@ -55,7 +55,7 @@ export default function Hero() {
         <div className="relative mx-auto aspect-square w-full max-w-[320px] md:max-w-105">
           <div className="absolute inset-0 rounded-[58%_42%_55%_45%/48%_56%_44%_52%] bg-soft" />
           <img
-            src="public/Lyn-bgpixel.png"
+            src="/Lyn-bgpixel.png"
             alt="Pixel illustration of Lynette wearing headphones and holding a laptop"
             className="absolute inset-[8%] h-[84%] w-[84%] object-contain"
           />
