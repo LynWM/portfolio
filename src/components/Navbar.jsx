@@ -23,7 +23,7 @@ export default function Navbar() {
         Skip to content
       </a>
 
-      <nav aria-label="Main" className="wrap flex h-17 items-center justify-between">
+      <nav aria-label="Main" className=" wrap max-w-none px-6 md:px-12 wrap flex h-18 items-center justify-between">
         <Link to="/" onClick={close} className="font-head text-2xl font-bold text-accent">
           LM
         </Link>
@@ -32,13 +32,13 @@ export default function Navbar() {
         <ul className="hidden items-center gap-6 md:flex">
           {links.map((l) => (
             <li key={l.to}>
-              <Link to={l.to} className="text-[15px] font-medium hover:text-accent">
+              <Link to={l.to} className="text-[17px] font-medium hover:text-accent">
                 {l.label}
               </Link>
             </li>
           ))}
           <li>
-            <a href="public/Lynette_Murathimi_CV.pdf" download className="btn btn-out btn-sm  hover:bg-accent hover:text-white">
+            <a href="public/Lynette_Murathimi_CV.pdf" download className=" text-[17px] btn btn-out btn-sm  hover:bg-accent hover:text-white">
               <Download size={16} aria-hidden="true" />
               Download CV
             </a>
