@@ -6,17 +6,21 @@ export default function Skills() {
     <section id="skills" className="section">
       <div className="wrap">
         <h2 className="mb-3 text-[clamp(30px,4vw,40px)] font-bold">Skills</h2>
-        <p className="mb-9 max-w-[60ch] text-muted">
-          The tools I use to take a product from idea to something people can open and use.
+        <p className="mb-7 max-w-[80ch] text-muted">
+          The languages and tools I use to take a product from idea to something people can open and use.
         </p>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 grid-cols-[repeat(auto-fit,minmax(260px,1fr))]">
           {skillGroups.map(({ title, Icon, items }) => (
             <div key={title} className="card">
-              <span className="mb-4 grid h-10 w-10 place-items-center rounded-full bg-soft text-accent">
-                <Icon size={20} aria-hidden="true" />
-              </span>
-              <h3 className="mb-3 text-xl font-semibold">{title}</h3>
+                <div className="flex gap-3">
+                    <span className="mb-4 grid h-8 w-8 place-items-center rounded-full bg-soft text-accent">
+                        <Icon size={18} aria-hidden="true" />
+                    </span> 
+
+                    <h3 className="mb-3 text-xl font-semibold">{title}</h3>
+                </div>
+
               <ul className="flex flex-wrap gap-2">
                 {items.map((item) => (
                   <li key={item} className="chip">

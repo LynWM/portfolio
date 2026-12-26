@@ -12,14 +12,9 @@ export const skillGroups = [
     items: ["React", "Tailwind CSS", "Flask", "SQLAlchemy", "Flutter"],
   },
   {
-    title: "Developer Tools",
+    title: "Developer & Design Tools",
     Icon: Wrench,
-    items: ["Git", "Github", "Firebase", "SPSS"],
-  },
-  {
-    title: "Design tools",
-    Icon: Palette,
-    items: ["Figma", "Canva"],
+    items: ["Git", "GitHub", "Firebase", "SPSS", "Figma", "Canva"],
   },
 ];
 
