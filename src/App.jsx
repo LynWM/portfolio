@@ -3,9 +3,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToHash from "./components/ScrollToHash";
 import Home from "./pages/Home";
-
-
-const CaseStudy = () => <div className="wrap section">Case study coming soon</div>;
+import CaseStudy from "./pages/CaseStudy";
 
 export default function App() {
   return (
