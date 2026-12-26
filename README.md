@@ -1,8 +1,8 @@
 # Lynette Murathimi | Portfolio
 
-Personal portfolio website for Lynette Murathimi, a junior software engineer who builds web and mobile products with a focus on UI and user experience.
+My Personal portfolio website.
 
-**Live site:** [add link after deploying]
+**Live site:** [Lynette Murathimi Portfolio](https://lynettemurathimi.vercel.app/)
 
 ## Features
 
@@ -43,8 +43,6 @@ The site runs at `http://localhost:5173`.
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Start the development server |
-| `npm run build` | Create a production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
 
 ## Environment variables
 
@@ -61,7 +59,7 @@ Restart the dev server after changing `.env`. The file is ignored by Git, so set
 ```
 public/
   Lynette_Murathimi.pdf      CV (used by the Download CV buttons)
-  lynette-illustration.png   Hero illustration
+  illustration.png   Hero illustration
   projects/                  Project screenshots
 src/
   components/                Navbar, Footer, Hero, About, Skills, Projects,
@@ -92,7 +90,7 @@ Content lives in `src/data/`, so most updates don't need any component changes:
 
 ## Deployment
 
-Deployed on Vercel (Netlify works the same way).
+Deployed on Vercel.
 
 1. Push the repository to GitHub.
 2. Import it in Vercel. The Vite preset is detected automatically.
